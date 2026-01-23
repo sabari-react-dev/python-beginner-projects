@@ -1,5 +1,10 @@
 #Variable - It shouldn't start with number, and should not contain hyphen(-) in it
 
+count=5                     #int datatype variable
+price=99.99                 #float datatype variable
+name="Sabari Krishnan B"    #string datatype variable
+is_active=True              #boolean datatype variable
+
 #Falsy values - [], 0, False, None,""
 
 # Even or odd
